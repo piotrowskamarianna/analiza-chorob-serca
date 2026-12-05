@@ -1,0 +1,16 @@
+---
+title: "Analiza czynników ryzyka chorób serca"
+author: "Marianna Piotrowska, Maksymilian Wdowczyk"
+date: "`r Sys.Date()`"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, warning = FALSE, message = FALSE)
+library(tidyverse)
+dane_surowe <- read_csv("Dane/heart_2022_with_nans.csv", show_col_types = FALSE)
+```
+
+# Wprowadzenie
+
+Zbiór danych ma `r nrow(dane_surowe)` wierszy i `r ncol(dane_surowe)` kolumn.
