@@ -54,5 +54,5 @@ src/*.o
 src/*.so
 src/*.dll
 
-Dane/
+Dane/heart_2022_no_nans.csv
 *.html
